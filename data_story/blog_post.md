@@ -18,7 +18,7 @@ These findings raise an important discussion about on-campus safety, and an even
 Analyzing the number of deaths by hazing per state shows that the state with the highest number of deaths across the analyzed time frame (2016-2026) was Kentucky, with 7 hazing-related deaths. The year with the most deaths was 2017, with the number dropping off in 2020, likely due to the COVID-19 pandemic and many students staying at home. 
 
 ![Deaths by year](images/Hazing_deaths_by_year.png)
-![Deaths by state](images/.png)
+![Deaths by state](images/Hazing_death_density.png)
 
 ## The Role of Alcohol
 
