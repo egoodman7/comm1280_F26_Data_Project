@@ -1,6 +1,6 @@
 # Fraternity Hazing and Campus Transparency: Conversation Behind Numbers 
 
-**Group 6:** Sarah Gebremeskel and Eliana Goodman
+**Group 6:** Sarah Gebremeskel and Elle Goodman
 
 ## Project Overview
 
@@ -41,7 +41,7 @@ This project explores how, in the U.S., public understanding of university, on-c
 
 Our state-level analysis identifies substantial variation in public hazing reporting coverage across four selected states with disclosure requirements.
 
-[Insert findings from the fraternity hazing analysis.]
+From our 2016-2026 analysis of the documented fatal hazing records, we found  alcohol to be a frequently documented factor, indicated by approximately 62.5% of the entries collected.  
 
 ## Limitations
 
