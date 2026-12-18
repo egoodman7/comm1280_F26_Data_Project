@@ -1,4 +1,4 @@
-# Behind the Numbers: What Campus Hazing Reports Reveal
+# Behind the Numbers: The Authentic Insight of Campus Hazing Reports
 
 ## Introduction
 
