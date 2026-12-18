@@ -1,0 +1,21 @@
+# Campus Hazing: Which Data is Missing?
+
+How much do we really know about campus hazing? Documented incident reports reveal a piece of the puzzle, but not the entire picture.
+
+Utilizing data from HazingInfo and Hank Nuwer's hazing archive, we were able to examine geographic patterns, institutional transparency, and alcohol involvement in some of these documented hazing cases.
+
+## The Reporting Gap
+
+We examined 205 institutions across four states, and of these, fewer than half published hazing reports. Louisiana had the lowest reporting coverage at approximately 18%, while Pennsylvania had the highest reporting coverage at 68%.
+
+These findings raise an important discussion about on-campus safety, and an even more important question — does a higher number of reported incidents indicate more on-campus hazing, or merely greater transparency?
+
+## The Role of Alcohol
+
+When we analyzed documented fatal hazing records from 2016 to 2026, we uncovered that 62.5% of our collected entries indicated alcohol involvement. While this finding does not establish a causal relationship, it reveals that alcohol is frequently present in documented fatal cases.
+
+## Why Does It Matter?
+
+When records are incomplete and reporting is inconsistent, it is difficult to understand the true reach and impact of hazing on college campuses, particularly in the U.S. To help universities get a better grasp on campus hazing incidents, a more comprehensive set of data, as well as greater institutional transparency, are absolutely imperative. They will go a long way in helping universities strengthen their prevention efforts by better understanding these incidents.
+
+[Explore our full data story and supporting analysis.](README.md)
