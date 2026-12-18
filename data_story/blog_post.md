@@ -13,7 +13,8 @@ These findings raise an important discussion about on-campus safety, and an even
 ## The Role of Alcohol
 
 When we analyzed documented fatal hazing records from 2016 to 2026, we uncovered that 62.5% of our collected entries indicated alcohol involvement. While this finding does not establish a causal relationship, it reveals that alcohol is frequently present in documented fatal cases.
-![Alcohol involvement](images/Alcohol involvement.png)
+
+![Alcohol involvement](images/Alcohol_involvement.png)
 
 ## Why Does It Matter?
 
