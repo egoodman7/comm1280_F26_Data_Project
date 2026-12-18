@@ -17,5 +17,3 @@ When we analyzed documented fatal hazing records from 2016 to 2026, we uncovered
 ## Why Does It Matter?
 
 When records are incomplete and reporting is inconsistent, it is difficult to understand the true reach and impact of hazing on college campuses, particularly in the U.S. To help universities get a better grasp on campus hazing incidents, a more comprehensive set of data, as well as greater institutional transparency, are absolutely imperative. They will go a long way in helping universities strengthen their prevention efforts by better understanding these incidents.
-
-[Explore our full data story and supporting analysis.](README.md)
