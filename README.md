@@ -1,4 +1,4 @@
-# Fraternity Hazing & Campus Transparency: Conversation Behind Numbers 
+# Fraternity Hazing and Campus Transparency: Conversation Behind Numbers 
 
 **Group 6:** [Sarah Gebremeskel] and [Elle Goodman]
 
