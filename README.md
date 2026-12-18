@@ -27,7 +27,7 @@ This project explores how, in the U.S., public understanding of university, on-c
 ### Data Analysis
 
 - [Campus transparency analysis](data_analysis/state_transparency.ipynb)
-- [Fraternity hazing and alcohol analysis](data_analysis/fraternity_hazing.ipynb)
+- [Alcohol Involvement and Geographic Analysis](data_analysis/alcohol_and_place.ipynb)
 
 ### Data Story
 
