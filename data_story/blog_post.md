@@ -10,11 +10,15 @@ We examined 205 institutions across four states, and of these, fewer than half p
 
 These findings raise an important discussion about on-campus safety, and an even more important question — does a higher number of reported incidents indicate more on-campus hazing, or merely greater transparency?
 
+![State reporting](images/State_reporting.png)
+![Reporting gaps](images/Reporting_gaps.png)
+
 ## The Role of Alcohol
 
 When we analyzed documented fatal hazing records from 2016 to 2026, we uncovered that 62.5% of our collected entries indicated alcohol involvement. While this finding does not establish a causal relationship, it reveals that alcohol is frequently present in documented fatal cases.
 
 ![Alcohol involvement](images/Alcohol_involvement.png)
+![Hazing deaths](images/Hazing_deaths_by_year.png)
 
 ## Why Does It Matter?
 
