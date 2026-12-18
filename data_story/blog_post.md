@@ -13,12 +13,18 @@ These findings raise an important discussion about on-campus safety, and an even
 ![State reporting](images/State_reporting.png)
 ![Reporting gaps](images/Reporting_gaps.png)
 
+## Hazing deaths by state
+
+Analyzing the number of deaths by hazing per state shows that the state with the highest number of deaths across the analyzed time frame (2016-2026) was Kentucky, with 7 hazing-related deaths. The year with the most deaths was 2017, with the number dropping off in 2020, likely due to the COVID-19 pandemic and many students staying at home. 
+
+![Deaths by year](images/Hazing_deaths_by_year.png)
+![Deaths by state](images/.png)
+
 ## The Role of Alcohol
 
 When we analyzed documented fatal hazing records from 2016 to 2026, we uncovered that 62.5% of our collected entries indicated alcohol involvement. While this finding does not establish a causal relationship, it reveals that alcohol is frequently present in documented fatal cases.
 
 ![Alcohol involvement](images/Alcohol_involvement.png)
-![Hazing deaths](images/Hazing_deaths_by_year.png)
 
 ## Why Does It Matter?
 
