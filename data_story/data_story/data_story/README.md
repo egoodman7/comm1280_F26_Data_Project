@@ -1,4 +1,4 @@
-# Behind the Numbers: The Authentic Insight of Campus Hazing Reports
+# Behind the Numbers: What Campus Hazing Reports Reveal
 
 ## Introduction
 
@@ -14,15 +14,11 @@ Louisiana had the lowest reporting coverage at around 18%, followed by Georgia a
 
 These discrepancies demonstrate that mere requirements for transparency do not guarantee institutional disclosure. Therefore, a higher number of documented incidents cannot be interpreted as direct evidence of greater hazing prevalence.
 
-[View our campus transparency analysis and visualizations.](../data_analysis/state_transparency.ipynb)
-
 ## Alcohol Involvement and Geographic Patterns
 
 Our second analysis focused on fatal hazing cases documented between 2016 and 2026. Within our dataset, 10% of the entries were inconclusive in indicating alcohol involvement, while 62.5% of the entries flagged alcohol involvement.
 
 Our geographic visualization displays, in a clearer manner, how these cases are distributed across states. Still, these geographic differences are potential reflections of variations in student populations, institutional reporting practices, and media coverage rather than hazing prevalence alone.
-
-[View our alcohol involvement analysis and geographic visualization.](../data_analysis/alcohol_and_place.ipynb)
 
 ## Conclusion and Limitations
 
